@@ -6,11 +6,6 @@ import { defineConfig } from "vite";
 export default defineConfig({
   plugins: [react(), tailwindcss()],
   base: "./",
-  resolve: {
-    alias: {
-      three: "three",
-    },
-  },
   build: {
     outDir: "dist",
     sourcemap: "inline",
@@ -18,8 +13,6 @@ export default defineConfig({
       output: {
         manualChunks: {
           "react-vendor": ["react", "react-dom"],
-          "wagmi-vendor": ["wagmi", "viem"],
-          "three-vendor": ["three"],
         },
       },
     },
