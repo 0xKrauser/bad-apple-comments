@@ -1,0 +1,15 @@
+{
+  "formatter": {
+    "enabled": true,
+    "indentStyle": "space",
+    "lineWidth": 120,
+    "ignore": ["node_modules", "dist", "build", "out", "public"]
+  },
+  "linter": {
+    "enabled": true,
+    "ignore": ["node_modules", "dist", "build", "out", "public"]
+  },
+  "organizeImports": {
+    "enabled": true
+  }
+}
